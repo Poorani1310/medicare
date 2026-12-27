@@ -1,0 +1,11 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: MEDICARE-USER
+  config:
+    import:
+    - optional:configserver:http://localhost:8888
+jwt:
+  secret:pooraniisaverygoodgirlwithlotofintellegence
